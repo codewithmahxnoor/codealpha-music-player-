@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #312e81,
+        #581c87
+    );
+
+    color: white;
+
+    padding: 30px;
+}
+
+
+/* ================= MUSIC PLAYER ================= */
+
+.music-player {
+    width: 400px;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.45);
+}
+
+
+/* ================= ALBUM ================= */
+
+.album {
+    width: 100%;
+
+    height: 330px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.album img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.5s;
+}
+
+.album img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ================= SONG INFO ================= */
+
+.song-info {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.song-info h2 {
+    font-size: 24px;
+
+    margin-bottom: 8px;
+}
+
+.song-info p {
+    color: #cbd5e1;
+
+    font-size: 14px;
+}
+
+
+/* ================= PROGRESS ================= */
+
+.progress-container {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.progress-container span {
+    font-size: 12px;
+
+    color: #cbd5e1;
+
+    min-width: 32px;
+}
+
+#duration {
+    text-align: right;
+}
+
+#progress {
+    flex: 1;
+
+    cursor: pointer;
+
+    accent-color: #a855f7;
+}
+
+
+/* ================= CONTROLS ================= */
+
+.controls {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.controls button {
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: rgba(255, 255, 255, 0.20);
+
+    transform: scale(1.1);
+}
+
+
+/* PLAY BUTTON */
+
+#play {
+    width: 60px;
+
+    height: 60px;
+
+    background: #a855f7;
+
+    font-size: 22px;
+
+    box-shadow:
+        0 8px 25px rgba(168, 85, 247, 0.45);
+}
+
+#play:hover {
+    background: #9333ea;
+
+    transform: scale(1.08);
+}
+
+
+/* ================= VOLUME ================= */
+
+.volume {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+}
+
+.volume span {
+    font-size: 18px;
+}
+
+#volume {
+    flex: 1;
+
+    cursor: pointer;
+
+    accent-color: #a855f7;
+}
+
+
+/* ================= PLAYLIST ================= */
+
+.playlist {
+    border-top:
+        1px solid rgba(255, 255, 255, 0.12);
+
+    padding-top: 20px;
+}
+
+.playlist h3 {
+    margin-bottom: 15px;
+
+    font-size: 18px;
+}
+
+
+/* Playlist Song */
+
+.playlist-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.playlist-item:hover {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.playlist-item.active {
+    background: rgba(168, 85, 247, 0.25);
+}
+
+.playlist-item img {
+    width: 45px;
+
+    height: 45px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+.playlist-item-info {
+    flex: 1;
+}
+
+.playlist-item-info h4 {
+    font-size: 14px;
+
+    margin-bottom: 4px;
+}
+
+.playlist-item-info p {
+    font-size: 12px;
+
+    color: #94a3b8;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .music-player {
+        width: 100%;
+
+        padding: 20px;
+    }
+
+    .album {
+        height: 280px;
+    }
+
+    .controls {
+        gap: 12px;
+    }
+
+}
